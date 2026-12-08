@@ -1,5 +1,3 @@
-# ascii_verse_code
-
 ## Setup
 
 ```bash
